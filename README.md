@@ -1,5 +1,7 @@
 # SafeBite MVP
 
+![SafeBite cover](./public/safebite-cover.svg)
+
 SafeBite helps people personalize food around allergies, health needs, and ingredient preferences before adding an item to cart.
 
 The core demo flow is:
