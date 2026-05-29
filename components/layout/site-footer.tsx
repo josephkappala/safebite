@@ -16,7 +16,7 @@ export function SiteFooter() {
             Menu
           </Link>
           <Link className="text-muted-foreground hover:text-foreground" href="/orders">
-            Orders
+            Saved reviews
           </Link>
           <Link className="text-muted-foreground hover:text-foreground" href="/cart">
             Cart

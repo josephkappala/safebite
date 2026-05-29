@@ -377,14 +377,14 @@ export const dishes: Dish[] = [
 
 export const testimonials = [
   {
-    quote: "The thali feels like it came from a neighbor who knows exactly how lunch should taste.",
+    quote: "I can see every ingredient, remove what worries me, and save the note before it reaches the cart.",
     name: "Ananya R.",
-    meta: "Orders every Tuesday"
+    meta: "Avoids dairy and peanuts"
   },
   {
-    quote: "Clear delivery estimates, lovely packaging, and the food still arrives warm.",
+    quote: "The High Risk badge makes the problem obvious before I customize a dish for my family.",
     name: "Rohit M.",
-    meta: "Family dinner buyer"
+    meta: "Health-conscious buyer"
   }
 ];
 
@@ -394,11 +394,11 @@ export const demoOrders: Order[] = [
     status: "preparing",
     customerName: "Demo Customer",
     customerPhone: "+91 98765 43210",
-    deliveryAddress: "12 Palm Street, Indiranagar, Bengaluru",
+    deliveryAddress: "Confirm dairy-free prep and avoid peanut cross-contact.",
     subtotal: 508,
     deliveryFee: 0,
     total: 508,
-    notes: "Ring the bell once.",
+    notes: "Mild spice and no ghee.",
     estimatedDeliveryAt: new Date(Date.now() + 32 * 60 * 1000).toISOString(),
     createdAt: new Date(Date.now() - 12 * 60 * 1000).toISOString(),
     items: [

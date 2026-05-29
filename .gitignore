@@ -4,6 +4,7 @@ node_modules/
 # Next.js
 .next/
 out/
+.vercel/
 
 # production
 build/
@@ -30,3 +31,4 @@ pnpm-debug.log*
 .DS_Store
 .idea/
 .vscode/
+.vercel

@@ -7,7 +7,7 @@ import { CartCount } from "@/components/cart/cart-count";
 
 const navItems = [
   { href: "/", label: "Personalize Food" },
-  { href: "/orders", label: "Orders" },
+  { href: "/orders", label: "History" },
   { href: "/profile", label: "Profile" }
 ];
 

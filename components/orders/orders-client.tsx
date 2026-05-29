@@ -2,7 +2,7 @@
 
 import * as React from "react";
 import Link from "next/link";
-import { CheckCircle2, Clock3, CookingPot, PackageCheck, Truck, type LucideIcon } from "lucide-react";
+import { CheckCircle2, Clock3, CookingPot, PackageCheck, ShieldCheck, type LucideIcon } from "lucide-react";
 
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -15,11 +15,11 @@ import { formatCurrency } from "@/lib/utils";
 const DEMO_ORDERS_KEY = "safebite-demo-orders-v1";
 
 const statusSteps: Array<{ status: OrderStatus; label: string; icon: LucideIcon }> = [
-  { status: "placed", label: "Placed", icon: CheckCircle2 },
-  { status: "confirmed", label: "Confirmed", icon: Clock3 },
-  { status: "preparing", label: "Preparing", icon: CookingPot },
-  { status: "out_for_delivery", label: "On the way", icon: Truck },
-  { status: "delivered", label: "Delivered", icon: PackageCheck }
+  { status: "placed", label: "Saved", icon: CheckCircle2 },
+  { status: "confirmed", label: "Reviewed", icon: ShieldCheck },
+  { status: "preparing", label: "Customized", icon: CookingPot },
+  { status: "out_for_delivery", label: "Kitchen note", icon: Clock3 },
+  { status: "delivered", label: "Ready to verify", icon: PackageCheck }
 ];
 
 export function OrdersClient({
@@ -94,7 +94,7 @@ function OrderCard({ order }: { order: Order }) {
     <Card className="bg-white">
       <CardHeader className="flex-row items-start justify-between gap-4 space-y-0">
         <div>
-          <CardTitle className="text-xl font-black">Order #{order.id.slice(0, 8)}</CardTitle>
+          <CardTitle className="text-xl font-black">Review #{order.id.slice(0, 8)}</CardTitle>
           <p className="mt-1 text-sm text-muted-foreground">
             {new Intl.DateTimeFormat("en-IN", {
               dateStyle: "medium",

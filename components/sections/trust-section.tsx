@@ -1,13 +1,13 @@
-import { Clock3, Flame, Star, Truck } from "lucide-react";
+import { Flame, ListChecks, ShieldCheck, Star } from "lucide-react";
 
 import { Card, CardContent } from "@/components/ui/card";
 import { testimonials } from "@/lib/mock-data";
 
 const stats = [
   { icon: Star, label: "Average rating", value: "4.8/5" },
-  { icon: Clock3, label: "Typical delivery", value: "28 min" },
-  { icon: Flame, label: "Fresh batches", value: "Daily" },
-  { icon: Truck, label: "Delivery fee from", value: "₹0" }
+  { icon: ShieldCheck, label: "Safety review", value: "Before cart" },
+  { icon: Flame, label: "Spice choices", value: "Mild-Hot" },
+  { icon: ListChecks, label: "Ingredient controls", value: "Removals" }
 ];
 
 export function TrustSection() {
